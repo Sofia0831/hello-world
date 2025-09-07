@@ -1,0 +1,18 @@
+# Overview
+
+Hello World program written in Python 
+Showing integration between Visual Studio Code and Python
+
+[Software Demo Video](http://youtube.link.goes.here)
+
+# Development Environment
+
+Visual Studio Code
+
+Python
+
+# Useful Websites
+
+{Make a list of websites that you found helpful in this project}
+* [Visual Studio Code](https://code.visualstudio.com/)
+* [Python](https://www.python.org/)
